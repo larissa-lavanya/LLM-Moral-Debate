@@ -1,0 +1,17 @@
+# Raw debate transcripts + argument files (~21.6k JSON files; not committed)
+Archive/
+
+# Judge logs / local outputs
+logs/
+metric_outputs/
+metrics_full.json
+human_annotation*.xlsx
+
+# Python / OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+*.zip

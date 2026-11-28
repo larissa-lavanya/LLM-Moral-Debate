@@ -1,0 +1,23 @@
+# Debate generation
+pyautogen>=0.2,<0.4      # debate.py / debate_v2.py (AutoGen GroupChat API); `ag2` also provides the `autogen` module
+requests                 # conversation.py / conversation_v2.py (Ollama HTTP API)
+
+# Argument extraction (LLM judge via an OpenAI-compatible vLLM server)
+openai>=1.0
+
+# Metrics, annotation sheets
+pandas
+openpyxl
+tqdm
+
+# Semantic analysis
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+sentence-transformers
+umap-learn
+hdbscan                  # analyse4 only
+spacy                    # analyse2 only (python -m spacy download en_core_web_sm)
+textstat                 # analyse2 only
